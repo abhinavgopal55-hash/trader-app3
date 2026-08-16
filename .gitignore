@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+traders.db
+*.db
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
